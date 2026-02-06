@@ -1,0 +1,58 @@
+[
+  {
+    "Id": "64de5ca2-7e9b-455c-adca-8011fd6de953",
+    "LatinskiNaziv": "Fifi_Na_Latinskom",
+    "Ime": "Fifi",
+    "Tip": 0,
+    "ProdajnaCena": 120,
+    "Prodat": true
+  },
+  {
+    "Id": "34d444d1-dfc0-470a-b4d5-b168a5aa8e81",
+    "LatinskiNaziv": "Flekibubu",
+    "Ime": "Fleki",
+    "Tip": 1,
+    "ProdajnaCena": 150,
+    "Prodat": true
+  },
+  {
+    "Id": "381cc5c3-655b-45d8-ae13-b09493f5e9a4",
+    "LatinskiNaziv": "Cricetinae",
+    "Ime": "Cvrcko",
+    "Tip": 2,
+    "ProdajnaCena": 70,
+    "Prodat": false
+  },
+  {
+    "Id": "b5f066ab-dfff-4654-8ed6-15609e4845ad",
+    "LatinskiNaziv": "Pas",
+    "Ime": "Dzeki",
+    "Tip": 0,
+    "ProdajnaCena": 20,
+    "Prodat": false
+  },
+  {
+    "Id": "86f745af-d8f8-4754-b2e2-b6ecfe4c29f8",
+    "LatinskiNaziv": "buksic",
+    "Ime": "majmunko",
+    "Tip": 1,
+    "ProdajnaCena": 1230,
+    "Prodat": false
+  },
+  {
+    "Id": "a1523184-2a2f-419b-bc58-e7c14505cbdb",
+    "LatinskiNaziv": "Marsupilami",
+    "Ime": "Dzerr",
+    "Tip": 6,
+    "ProdajnaCena": 20,
+    "Prodat": true
+  },
+  {
+    "Id": "d942dc85-0a4a-43f6-a6f6-00b6c967e006",
+    "LatinskiNaziv": "Krizzlie",
+    "Ime": "Kris",
+    "Tip": 1,
+    "ProdajnaCena": 13.67,
+    "Prodat": false
+  }
+]

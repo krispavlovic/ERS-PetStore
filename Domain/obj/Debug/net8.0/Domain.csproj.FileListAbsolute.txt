@@ -1,0 +1,11 @@
+E:\Kris Faks\PetStore\Domain\bin\Debug\net8.0\Domain.deps.json
+E:\Kris Faks\PetStore\Domain\bin\Debug\net8.0\Domain.dll
+E:\Kris Faks\PetStore\Domain\bin\Debug\net8.0\Domain.pdb
+E:\Kris Faks\PetStore\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Kris Faks\PetStore\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+E:\Kris Faks\PetStore\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+E:\Kris Faks\PetStore\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+E:\Kris Faks\PetStore\Domain\obj\Debug\net8.0\Domain.dll
+E:\Kris Faks\PetStore\Domain\obj\Debug\net8.0\refint\Domain.dll
+E:\Kris Faks\PetStore\Domain\obj\Debug\net8.0\Domain.pdb
+E:\Kris Faks\PetStore\Domain\obj\Debug\net8.0\ref\Domain.dll

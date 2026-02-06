@@ -1,0 +1,15 @@
+E:\Kris Faks\PetStore\Application\bin\Debug\net8.0\Application.deps.json
+E:\Kris Faks\PetStore\Application\bin\Debug\net8.0\Application.dll
+E:\Kris Faks\PetStore\Application\bin\Debug\net8.0\Application.pdb
+E:\Kris Faks\PetStore\Application\bin\Debug\net8.0\Domain.dll
+E:\Kris Faks\PetStore\Application\bin\Debug\net8.0\Domain.pdb
+E:\Kris Faks\PetStore\Application\obj\Debug\net8.0\Application.csproj.AssemblyReference.cache
+E:\Kris Faks\PetStore\Application\obj\Debug\net8.0\Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\Kris Faks\PetStore\Application\obj\Debug\net8.0\Application.AssemblyInfoInputs.cache
+E:\Kris Faks\PetStore\Application\obj\Debug\net8.0\Application.AssemblyInfo.cs
+E:\Kris Faks\PetStore\Application\obj\Debug\net8.0\Application.csproj.CoreCompileInputs.cache
+E:\Kris Faks\PetStore\Application\obj\Debug\net8.0\Applicat.44B5EDA2.Up2Date
+E:\Kris Faks\PetStore\Application\obj\Debug\net8.0\Application.dll
+E:\Kris Faks\PetStore\Application\obj\Debug\net8.0\refint\Application.dll
+E:\Kris Faks\PetStore\Application\obj\Debug\net8.0\Application.pdb
+E:\Kris Faks\PetStore\Application\obj\Debug\net8.0\ref\Application.dll

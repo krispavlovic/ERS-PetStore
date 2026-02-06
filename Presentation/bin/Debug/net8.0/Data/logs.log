@@ -1,0 +1,65 @@
+WARNING | 2026-01-24 05:35:26 | Neuspesno logovanje za korisnika .
+WARNING | 2026-01-24 05:35:35 | Neuspesno logovanje za korisnika .
+WARNING | 2026-01-24 05:35:50 | Neuspesno logovanje za korisnika .
+WARNING | 2026-01-24 05:37:01 | Neuspesno logovanje za korisnika .
+WARNING | 2026-01-24 05:39:12 | Uneseno: menadzer, menadzer123.
+WARNING | 2026-01-24 05:39:12 | Neuspesno logovanje za korisnika .
+WARNING | 2026-01-24 05:44:04 | Broj detektovanih korisnika 0.
+WARNING | 2026-01-24 05:44:04 | Neuspesno logovanje za korisnika .
+WARNING | 2026-01-24 05:50:08 | Putanja citanja korisnika Infrastructure.Repositories.KorisnikRepozitorijum.
+WARNING | 2026-01-24 05:50:08 | Neuspesno logovanje za korisnika .
+WARNING | 2026-01-24 05:51:29 | Putanja citanja korisnika Infrastructure.Repositories.KorisnikRepozitorijum.
+WARNING | 2026-01-24 05:51:29 | Neuspesno logovanje za korisnika .
+WARNING | 2026-01-24 05:52:52 | Putanja citanja korisnika Infrastructure.Repositories.KorisnikRepozitorijum.
+WARNING | 2026-01-24 05:52:53 | Neuspesno logovanje za korisnika .
+WARNING | 2026-01-24 05:53:35 | Putanja citanja korisnika Infrastructure.Repositories.KorisnikRepozitorijum.
+WARNING | 2026-01-24 05:53:35 | Neuspesno logovanje za korisnika .
+WARNING | 2026-01-24 05:54:07 | Putanja citanja korisnika Infrastructure.Repositories.KorisnikRepozitorijum.
+WARNING | 2026-01-24 05:54:07 | Neuspesno logovanje za korisnika .
+WARNING | 2026-01-24 05:54:20 | Putanja citanja korisnika Infrastructure.Repositories.KorisnikRepozitorijum.
+WARNING | 2026-01-24 05:54:20 | Neuspesno logovanje za korisnika .
+WARNING | 2026-01-24 05:55:48 | Putanja citanja korisnika Infrastructure.Repositories.KorisnikRepozitorijum.
+WARNING | 2026-01-24 05:55:48 | Neuspesno logovanje za korisnika .
+WARNING | 2026-01-24 05:56:02 | Putanja citanja korisnika Infrastructure.Repositories.KorisnikRepozitorijum.
+WARNING | 2026-01-24 05:56:02 | Neuspesno logovanje za korisnika .
+WARNING | 2026-01-24 05:56:19 | Putanja citanja korisnika Infrastructure.Repositories.KorisnikRepozitorijum.
+WARNING | 2026-01-24 05:56:19 | Neuspesno logovanje za korisnika .
+WARNING | 2026-01-24 05:56:36 | Putanja citanja korisnika Infrastructure.Repositories.KorisnikRepozitorijum.
+WARNING | 2026-01-24 05:56:36 | Neuspesno logovanje za korisnika .
+WARNING | 2026-01-24 05:57:27 | Putanja citanja korisnika Infrastructure.Repositories.KorisnikRepozitorijum.
+WARNING | 2026-01-24 05:58:31 | Putanja citanja korisnika Infrastructure.Repositories.KorisnikRepozitorijum.
+WARNING | 2026-01-24 05:58:31 | Neuspesno logovanje za korisnika Domain.Entities.Korisnik.
+WARNING | 2026-01-24 05:59:25 | Putanja citanja korisnika Infrastructure.Repositories.KorisnikRepozitorijum.
+WARNING | 2026-01-24 05:59:25 | Neuspesno logovanje za korisnika Domain.Entities.Korisnik.
+WARNING | 2026-01-24 06:00:19 | Putanja citanja korisnika Infrastructure.Repositories.KorisnikRepozitorijum.
+WARNING | 2026-01-24 06:00:19 | Neuspesno logovanje za korisnika Domain.Entities.Korisnik.
+WARNING | 2026-01-24 06:01:31 | Putanja citanja korisnika Infrastructure.Repositories.KorisnikRepozitorijum.
+WARNING | 2026-01-24 06:02:18 | Putanja citanja korisnika Infrastructure.Repositories.KorisnikRepozitorijum.
+WARNING | 2026-01-24 06:03:45 | Neuspesno logovanje za korisnika Marko.
+WARNING | 2026-01-24 06:04:56 | Potencijalan korisnik Milos.
+WARNING | 2026-01-24 06:04:56 | Neuspesno logovanje za korisnika menadzer.
+WARNING | 2026-01-24 06:05:31 | Potencijalan korisnik False.
+WARNING | 2026-01-24 06:05:31 | Neuspesno logovanje za korisnika menadzer.
+WARNING | 2026-01-24 06:06:10 | Potencijalan korisnik True.
+INFO | 2026-01-24 06:06:10 | Korisnik 'menadzer' se uspesno ulogovao kao Menadzer.
+INFO | 2026-01-24 06:08:16 | Korisnik 'prodavac' se uspesno ulogovao kao Prodavac.
+INFO | 2026-01-24 06:11:47 | Korisnik 'menadzer' se uspesno ulogovao kao Menadzer.
+INFO | 2026-01-24 06:17:01 | Korisnik 'menadzer' se uspesno ulogovao kao Menadzer.
+INFO | 2026-01-24 06:17:09 | Korisnik 'prodavac' se uspesno ulogovao kao Prodavac.
+INFO | 2026-01-24 06:24:57 | Korisnik 'menadzer' se uspesno ulogovao kao Menadzer.
+INFO | 2026-01-24 06:25:11 | Dodat ljubimac 'majmunko' (buksic).
+INFO | 2026-01-24 06:25:32 | Korisnik 'menadzer' se uspesno ulogovao kao Menadzer.
+INFO | 2026-01-24 06:25:48 | Dodat ljubimac 'Dzerr' (Marsupilami).
+INFO | 2026-01-24 06:28:55 | Korisnik 'menadzer' se uspesno ulogovao kao Menadzer.
+INFO | 2026-01-24 06:32:47 | Korisnik 'menadzer' se uspesno ulogovao kao Menadzer.
+INFO | 2026-01-24 06:33:54 | Korisnik 'prodavac' se uspesno ulogovao kao Prodavac.
+INFO | 2026-01-24 06:34:26 | Korisnik 'prodavac' se uspesno ulogovao kao Prodavac.
+INFO | 2026-01-24 06:40:15 | Korisnik 'prodavac' se uspesno ulogovao kao Prodavac.
+INFO | 2026-01-24 06:40:37 | NOCNA PRODAJA: Prodat ljubimac 'Fifi' za 132.00, prodavac: Marko Prodavko
+INFO | 2026-01-24 06:41:05 | Korisnik 'menadzer' se uspesno ulogovao kao Menadzer.
+INFO | 2026-01-24 06:42:31 | Korisnik 'menadzer' se uspesno ulogovao kao Menadzer.
+INFO | 2026-02-06 17:06:14 | Korisnik 'prodavac' se uspesno ulogovao kao Prodavac.
+INFO | 2026-02-06 17:07:02 | NOCNA PRODAJA: Prodat ljubimac 'Dzerr' za 22.00, prodavac: Marko Prodavko
+INFO | 2026-02-06 17:08:39 | Korisnik 'menadzer' se uspesno ulogovao kao Menadzer.
+INFO | 2026-02-06 17:09:39 | Dodat ljubimac 'Kris' (Krizzlie).
+INFO | 2026-02-06 17:09:54 | Korisnik 'prodavac' se uspesno ulogovao kao Prodavac.
