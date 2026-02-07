@@ -33,19 +33,48 @@ namespace Infrastructure.Repositories
 
         public FiskalniRacun? VratiPoId(Guid id) => ProcitajRacune().FirstOrDefault(racun => racun.Id == id);
 
-        public void Dodaj(FiskalniRacun racun) => ProcitajRacune().Add(racun);
-
-        public void Azuriraj(FiskalniRacun racun)
+        public bool Dodaj(FiskalniRacun racun)
         {
-            List <FiskalniRacun> svi = ProcitajRacune();
-            var index = svi.FindIndex(x => x.Id == racun.Id);
-            if (index >= 0) svi[index] = racun;
+            try
+            {
+                ProcitajRacune().Add(racun);
+                return true;
+            }catch
+            {
+                return false;
+            }
+            
         }
 
-        public void Sacuvaj()
+        public bool Azuriraj(FiskalniRacun racun)
         {
-            List<FiskalniRacun> svi = ProcitajRacune();
-            _jsonFile.WriteList(_path, svi);
+            try
+            {
+                List<FiskalniRacun> svi = ProcitajRacune();
+                int index = svi.FindIndex(x => x.Id == racun.Id);
+                if (index >= 0) svi[index] = racun;
+                return true;
+            }
+            catch
+            {
+                return false;
+            }
+            
+        }
+
+        public bool Sacuvaj()
+        {
+            try
+            {
+                List<FiskalniRacun> svi = ProcitajRacune();
+                _jsonFile.WriteList(_path, svi);
+                return true;
+            }
+            catch
+            {
+                return false;
+            }
+            
         }
     }
 }

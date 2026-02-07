@@ -50,13 +50,13 @@ namespace Presentation
 
 
                 Console.Write("Username: ");
-                var username = Console.ReadLine() ?? "";
+                string username = Console.ReadLine() ?? "";
 
                 Console.Write("Password: ");
-                var password = Console.ReadLine() ?? "";
+                string password = Console.ReadLine() ?? "";
                 Console.WriteLine();
 
-                var user = _autorizacijaServis.Login(username, password);
+                Korisnik? user = _autorizacijaServis.Login(username, password);
                 if (user != null) return user;
 
                 Console.WriteLine("Pogresno korisnicko ime ili lozinka. Pritisnite bilo koje dugme da nastavite...");
@@ -85,7 +85,7 @@ namespace Presentation
                     Console.WriteLine("3) Prikazi sve fiskalne racune");
                     Console.WriteLine("0) Izloguj se");
                 }
-                else // Seller
+                else // Prodavac
                 {
                     Console.WriteLine("1) Prikazi neprodate ljubimce");
                     Console.WriteLine("2) Prodaj ljubimca (izdaj fiskalni racun)");
@@ -167,9 +167,22 @@ namespace Presentation
             Console.Write("Ime Ljubimca: ");
             string ime = Console.ReadLine() ?? "";
 
-            Console.WriteLine("Tip: 0 = Sisar, 1 = Gmizavac, 2 = Glodar");
-            Console.Write("Tip ljubimca: ");
-            int.TryParse(Console.ReadLine(), out int brojTipa);
+            int brojTipa;
+
+            do
+            {
+                
+                Console.WriteLine("Tip: 0 = Sisar, 1 = Gmizavac, 2 = Glodar");
+                Console.Write("Tip ljubimca: ");
+                int.TryParse(Console.ReadLine(), out brojTipa);
+
+                if (brojTipa < 0 || brojTipa > 2)
+                {
+                    Console.WriteLine("Greska! Tip ljubimca nije u navedenom rasponu. Poksajte ponovo.");
+                }
+
+            } while (brojTipa < 0 || brojTipa > 2);
+            
 
             TipLjubimca tipLjubimca = (TipLjubimca)brojTipa;
 
@@ -277,10 +290,10 @@ namespace Presentation
                 Console.WriteLine($"{ljubimac.Id} | {ljubimac.Ime} | {ljubimac.Tip} | Cena={ljubimac.ProdajnaCena}");
 
             Console.WriteLine();
-            Console.Write("Enter Pet ID: ");
-            var idText = Console.ReadLine();
+            Console.Write("Unesi ID ljubimca: ");
+            string? idText = Console.ReadLine();
 
-            if (!Guid.TryParse(idText, out var ljubimacId))
+            if (!Guid.TryParse(idText, out Guid ljubimacId))
                 throw new ArgumentException("Pogresan GUID.");
 
             IProdajaServis prodaja = _prodajniServis.Izaberi();
@@ -293,7 +306,7 @@ namespace Presentation
             Console.WriteLine($"Datum i Vreme: {racun.VremeProdaje:yyyy-MM-dd HH:mm:ss}");
             Console.WriteLine($"Ukupno: {racun.UkupanIznos}");
             Console.WriteLine("======================================");
-            Console.WriteLine("Press any key...");
+            Console.WriteLine("Pritisnite bilo koje dugme da nastavite...");
             Console.ReadKey();
         }
     }

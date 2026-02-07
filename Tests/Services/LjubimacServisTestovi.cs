@@ -15,12 +15,12 @@ namespace Tests.Services
         [Test]
         public void DodajLjubimca_KadaJePrepuno_Greska()
         {
-            var ljubimacRepozitorijum = new Mock<ILjubimacRepozitorijum>();
-            var logovanje = new Mock<ILogovanjeDogadjaja>();
+            Mock<ILjubimacRepozitorijum> ljubimacRepozitorijum = new Mock<ILjubimacRepozitorijum>();
+            Mock<ILogovanjeDogadjaja> logovanje = new Mock<ILogovanjeDogadjaja>();
 
             ljubimacRepozitorijum.Setup(x => x.IzbrojSve()).Returns(10);
 
-            var ljubimacServis = new LjubimacServis(ljubimacRepozitorijum.Object, logovanje.Object);
+            LjubimacServis ljubimacServis = new LjubimacServis(ljubimacRepozitorijum.Object, logovanje.Object);
 
             Assert.Throws<InvalidOperationException>(() =>
                 ljubimacServis.DodajLjubimca(new Ljubimac { Ime = "Tedi", LatinskiNaziv = "Latinski", ProdajnaCena = 10.5m })
@@ -30,12 +30,12 @@ namespace Tests.Services
         [Test]
         public void DodajLjubimca_Uspesno_DodajISacuvaj()
         {
-            var ljubimacRepozitorijum = new Mock<ILjubimacRepozitorijum>();
-            var logovanje = new Mock<ILogovanjeDogadjaja>();
+            Mock<ILjubimacRepozitorijum> ljubimacRepozitorijum = new Mock<ILjubimacRepozitorijum>();
+            Mock<ILogovanjeDogadjaja> logovanje = new Mock<ILogovanjeDogadjaja>();
 
             ljubimacRepozitorijum.Setup(x => x.IzbrojSve()).Returns(0);
 
-            var ljubimacServis = new LjubimacServis(ljubimacRepozitorijum.Object, logovanje.Object);
+            LjubimacServis ljubimacServis = new LjubimacServis(ljubimacRepozitorijum.Object, logovanje.Object);
 
             ljubimacServis.DodajLjubimca(new Ljubimac { Ime = "Tedi", LatinskiNaziv = "Latinski", ProdajnaCena = 10.5m });
 
