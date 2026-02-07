@@ -63,3 +63,7 @@ INFO | 2026-02-06 17:07:02 | NOCNA PRODAJA: Prodat ljubimac 'Dzerr' za 22.00, pr
 INFO | 2026-02-06 17:08:39 | Korisnik 'menadzer' se uspesno ulogovao kao Menadzer.
 INFO | 2026-02-06 17:09:39 | Dodat ljubimac 'Kris' (Krizzlie).
 INFO | 2026-02-06 17:09:54 | Korisnik 'prodavac' se uspesno ulogovao kao Prodavac.
+INFO | 2026-02-06 18:43:56 | Korisnik 'prodavac' se uspesno ulogovao kao Prodavac.
+INFO | 2026-02-06 18:44:31 | Korisnik 'menadzer' se uspesno ulogovao kao Menadzer.
+ERROR | 2026-02-06 18:44:47 | Pokusano dodavanje ljubimca sa nemogucom cenom.
+INFO | 2026-02-06 21:16:51 | Korisnik 'prodavac' se uspesno ulogovao kao Prodavac.

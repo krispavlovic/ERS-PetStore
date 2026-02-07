@@ -1,25 +1,64 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "E:\\Kris Faks\\PetStore\\",
+  "WorkspaceRootPath": "C:\\Fakultet-projekti\\PetStore\\PetStore\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E50772EE-3633-4FC2-8D60-01B96CD8AFF2}|Application\\Application.csproj|e:\\kris faks\\petstore\\application\\services\\prodajniservisizbor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E50772EE-3633-4FC2-8D60-01B96CD8AFF2}|Application\\Application.csproj|solutionrelative:application\\services\\prodajniservisizbor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Korisnik\\Desktop\\BAZE\\UBP3 (3)\\UBP3\\04_BP1_OP_primeri\\04_BP1_OP_primeri\\rasuta\\hash_file.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E50772EE-3633-4FC2-8D60-01B96CD8AFF2}|Application\\Application.csproj|e:\\kris faks\\petstore\\application\\services\\dnevnaprodajaservis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EE0815F6-3504-43DD-8846-0B11180DD5D0}|Infrastructure\\Infrastructure.csproj|c:\\fakultet-projekti\\petstore\\petstore\\infrastructure\\logging\\logovanjefile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE0815F6-3504-43DD-8846-0B11180DD5D0}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\logging\\logovanjefile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E50772EE-3633-4FC2-8D60-01B96CD8AFF2}|Application\\Application.csproj|c:\\fakultet-projekti\\petstore\\petstore\\application\\services\\fiskalniracunservis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E50772EE-3633-4FC2-8D60-01B96CD8AFF2}|Application\\Application.csproj|solutionrelative:application\\services\\fiskalniracunservis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E50772EE-3633-4FC2-8D60-01B96CD8AFF2}|Application\\Application.csproj|c:\\fakultet-projekti\\petstore\\petstore\\application\\interfaces\\iljubimacservis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E50772EE-3633-4FC2-8D60-01B96CD8AFF2}|Application\\Application.csproj|solutionrelative:application\\interfaces\\iljubimacservis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5C18ACB-28D6-459A-9571-4F3F63A0BECA}|Domain\\Domain.csproj|c:\\fakultet-projekti\\petstore\\petstore\\domain\\entities\\fiskalniracun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5C18ACB-28D6-459A-9571-4F3F63A0BECA}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\fiskalniracun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5C18ACB-28D6-459A-9571-4F3F63A0BECA}|Domain\\Domain.csproj|c:\\fakultet-projekti\\petstore\\petstore\\domain\\entities\\korisnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5C18ACB-28D6-459A-9571-4F3F63A0BECA}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\korisnik.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE0815F6-3504-43DD-8846-0B11180DD5D0}|Infrastructure\\Infrastructure.csproj|c:\\fakultet-projekti\\petstore\\petstore\\infrastructure\\options\\cuvanjepodataka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE0815F6-3504-43DD-8846-0B11180DD5D0}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\options\\cuvanjepodataka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5C18ACB-28D6-459A-9571-4F3F63A0BECA}|Domain\\Domain.csproj|c:\\fakultet-projekti\\petstore\\petstore\\domain\\entities\\ljubimac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C5C18ACB-28D6-459A-9571-4F3F63A0BECA}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\ljubimac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC8FA2A3-369E-434D-88AE-18FB498A5F8D}|Tests\\Tests.csproj|c:\\fakultet-projekti\\petstore\\petstore\\tests\\services\\dnevnaprodajaservistestovi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC8FA2A3-369E-434D-88AE-18FB498A5F8D}|Tests\\Tests.csproj|solutionrelative:tests\\services\\dnevnaprodajaservistestovi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC8FA2A3-369E-434D-88AE-18FB498A5F8D}|Tests\\Tests.csproj|c:\\fakultet-projekti\\petstore\\petstore\\tests\\model\\ljubimactestovi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC8FA2A3-369E-434D-88AE-18FB498A5F8D}|Tests\\Tests.csproj|solutionrelative:tests\\model\\ljubimactestovi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E50772EE-3633-4FC2-8D60-01B96CD8AFF2}|Application\\Application.csproj|c:\\fakultet-projekti\\petstore\\petstore\\application\\services\\dnevnaprodajaservis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E50772EE-3633-4FC2-8D60-01B96CD8AFF2}|Application\\Application.csproj|solutionrelative:application\\services\\dnevnaprodajaservis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E50772EE-3633-4FC2-8D60-01B96CD8AFF2}|Application\\Application.csproj|e:\\kris faks\\petstore\\application\\interfaces\\ilogovanjedogadjaja.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E50772EE-3633-4FC2-8D60-01B96CD8AFF2}|Application\\Application.csproj|c:\\fakultet-projekti\\petstore\\petstore\\application\\services\\prodajniservisizbor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E50772EE-3633-4FC2-8D60-01B96CD8AFF2}|Application\\Application.csproj|solutionrelative:application\\services\\prodajniservisizbor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E50772EE-3633-4FC2-8D60-01B96CD8AFF2}|Application\\Application.csproj|c:\\fakultet-projekti\\petstore\\petstore\\application\\interfaces\\ilogovanjedogadjaja.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E50772EE-3633-4FC2-8D60-01B96CD8AFF2}|Application\\Application.csproj|solutionrelative:application\\interfaces\\ilogovanjedogadjaja.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{47EC47F3-4872-421B-9B8C-2B238A3CDCB5}|Presentation\\Presentation.csproj|e:\\kris faks\\petstore\\presentation\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{47EC47F3-4872-421B-9B8C-2B238A3CDCB5}|Presentation\\Presentation.csproj|c:\\fakultet-projekti\\petstore\\petstore\\presentation\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{47EC47F3-4872-421B-9B8C-2B238A3CDCB5}|Presentation\\Presentation.csproj|solutionrelative:presentation\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C5C18ACB-28D6-459A-9571-4F3F63A0BECA}|Domain\\Domain.csproj|e:\\kris faks\\petstore\\domain\\enums\\tipljubimca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C5C18ACB-28D6-459A-9571-4F3F63A0BECA}|Domain\\Domain.csproj|c:\\fakultet-projekti\\petstore\\petstore\\domain\\enums\\tipljubimca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C5C18ACB-28D6-459A-9571-4F3F63A0BECA}|Domain\\Domain.csproj|solutionrelative:domain\\enums\\tipljubimca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -30,45 +69,171 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "hash_file.c",
+              "DocumentMoniker": "C:\\Users\\Korisnik\\Desktop\\BAZE\\UBP3 (3)\\UBP3\\04_BP1_OP_primeri\\04_BP1_OP_primeri\\rasuta\\hash_file.c",
+              "RelativeDocumentMoniker": "..\\..\\..\\Users\\Korisnik\\Desktop\\BAZE\\UBP3 (3)\\UBP3\\04_BP1_OP_primeri\\04_BP1_OP_primeri\\rasuta\\hash_file.c",
+              "ToolTip": "C:\\Users\\Korisnik\\Desktop\\BAZE\\UBP3 (3)\\UBP3\\04_BP1_OP_primeri\\04_BP1_OP_primeri\\rasuta\\hash_file.c",
+              "RelativeToolTip": "..\\..\\..\\Users\\Korisnik\\Desktop\\BAZE\\UBP3 (3)\\UBP3\\04_BP1_OP_primeri\\04_BP1_OP_primeri\\rasuta\\hash_file.c",
+              "ViewState": "AQIAAAUBAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-02-07T02:37:24.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LogovanjeFile.cs",
+              "DocumentMoniker": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Infrastructure\\Logging\\LogovanjeFile.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Logging\\LogovanjeFile.cs",
+              "ToolTip": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Infrastructure\\Logging\\LogovanjeFile.cs",
+              "RelativeToolTip": "Infrastructure\\Logging\\LogovanjeFile.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T20:24:44.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FiskalniRacunServis.cs",
+              "DocumentMoniker": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Application\\Services\\FiskalniRacunServis.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\FiskalniRacunServis.cs",
+              "ToolTip": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Application\\Services\\FiskalniRacunServis.cs",
+              "RelativeToolTip": "Application\\Services\\FiskalniRacunServis.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T20:24:32.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ILjubimacServis.cs",
+              "DocumentMoniker": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Application\\Interfaces\\ILjubimacServis.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\ILjubimacServis.cs",
+              "ToolTip": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Application\\Interfaces\\ILjubimacServis.cs",
+              "RelativeToolTip": "Application\\Interfaces\\ILjubimacServis.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T20:24:28.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FiskalniRacun.cs",
+              "DocumentMoniker": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Domain\\Entities\\FiskalniRacun.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\FiskalniRacun.cs",
+              "ToolTip": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Domain\\Entities\\FiskalniRacun.cs",
+              "RelativeToolTip": "Domain\\Entities\\FiskalniRacun.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T20:24:21.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Korisnik.cs",
+              "DocumentMoniker": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Domain\\Entities\\Korisnik.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Korisnik.cs",
+              "ToolTip": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Domain\\Entities\\Korisnik.cs",
+              "RelativeToolTip": "Domain\\Entities\\Korisnik.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T20:24:11.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CuvanjePodataka.cs",
+              "DocumentMoniker": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Infrastructure\\Options\\CuvanjePodataka.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Options\\CuvanjePodataka.cs",
+              "ToolTip": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Infrastructure\\Options\\CuvanjePodataka.cs",
+              "RelativeToolTip": "Infrastructure\\Options\\CuvanjePodataka.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T20:24:07.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Ljubimac.cs",
+              "DocumentMoniker": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Domain\\Entities\\Ljubimac.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Ljubimac.cs",
+              "ToolTip": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Domain\\Entities\\Ljubimac.cs",
+              "RelativeToolTip": "Domain\\Entities\\Ljubimac.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T20:23:55.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DnevnaProdajaServisTestovi.cs",
+              "DocumentMoniker": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Tests\\Services\\DnevnaProdajaServisTestovi.cs",
+              "RelativeDocumentMoniker": "Tests\\Services\\DnevnaProdajaServisTestovi.cs",
+              "ToolTip": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Tests\\Services\\DnevnaProdajaServisTestovi.cs",
+              "RelativeToolTip": "Tests\\Services\\DnevnaProdajaServisTestovi.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T20:22:53.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LjubimacTestovi.cs",
+              "DocumentMoniker": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Tests\\Model\\LjubimacTestovi.cs",
+              "RelativeDocumentMoniker": "Tests\\Model\\LjubimacTestovi.cs",
+              "ToolTip": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Tests\\Model\\LjubimacTestovi.cs",
+              "RelativeToolTip": "Tests\\Model\\LjubimacTestovi.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T20:21:11.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "ProdajniServisIzbor.cs",
-              "DocumentMoniker": "E:\\Kris Faks\\PetStore\\Application\\Services\\ProdajniServisIzbor.cs",
+              "DocumentMoniker": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Application\\Services\\ProdajniServisIzbor.cs",
               "RelativeDocumentMoniker": "Application\\Services\\ProdajniServisIzbor.cs",
-              "ToolTip": "E:\\Kris Faks\\PetStore\\Application\\Services\\ProdajniServisIzbor.cs",
+              "ToolTip": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Application\\Services\\ProdajniServisIzbor.cs",
               "RelativeToolTip": "Application\\Services\\ProdajniServisIzbor.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-06T16:12:24.566Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 10,
               "Title": "DnevnaProdajaServis.cs",
-              "DocumentMoniker": "E:\\Kris Faks\\PetStore\\Application\\Services\\DnevnaProdajaServis.cs",
+              "DocumentMoniker": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Application\\Services\\DnevnaProdajaServis.cs",
               "RelativeDocumentMoniker": "Application\\Services\\DnevnaProdajaServis.cs",
-              "ToolTip": "E:\\Kris Faks\\PetStore\\Application\\Services\\DnevnaProdajaServis.cs",
+              "ToolTip": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Application\\Services\\DnevnaProdajaServis.cs",
               "RelativeToolTip": "Application\\Services\\DnevnaProdajaServis.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-24T05:49:29.796Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 12,
               "Title": "ILogovanjeDogadjaja.cs",
-              "DocumentMoniker": "E:\\Kris Faks\\PetStore\\Application\\Interfaces\\ILogovanjeDogadjaja.cs",
+              "DocumentMoniker": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Application\\Interfaces\\ILogovanjeDogadjaja.cs",
               "RelativeDocumentMoniker": "Application\\Interfaces\\ILogovanjeDogadjaja.cs",
-              "ToolTip": "E:\\Kris Faks\\PetStore\\Application\\Interfaces\\ILogovanjeDogadjaja.cs",
+              "ToolTip": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Application\\Interfaces\\ILogovanjeDogadjaja.cs",
               "RelativeToolTip": "Application\\Interfaces\\ILogovanjeDogadjaja.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -76,11 +241,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 14,
               "Title": "TipLjubimca.cs",
-              "DocumentMoniker": "E:\\Kris Faks\\PetStore\\Domain\\Enums\\TipLjubimca.cs",
+              "DocumentMoniker": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Domain\\Enums\\TipLjubimca.cs",
               "RelativeDocumentMoniker": "Domain\\Enums\\TipLjubimca.cs",
-              "ToolTip": "E:\\Kris Faks\\PetStore\\Domain\\Enums\\TipLjubimca.cs",
+              "ToolTip": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Domain\\Enums\\TipLjubimca.cs",
               "RelativeToolTip": "Domain\\Enums\\TipLjubimca.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -88,11 +253,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 13,
               "Title": "MainMenu.cs",
-              "DocumentMoniker": "E:\\Kris Faks\\PetStore\\Presentation\\MainMenu.cs",
+              "DocumentMoniker": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Presentation\\MainMenu.cs",
               "RelativeDocumentMoniker": "Presentation\\MainMenu.cs",
-              "ToolTip": "E:\\Kris Faks\\PetStore\\Presentation\\MainMenu.cs",
+              "ToolTip": "C:\\Fakultet-projekti\\PetStore\\PetStore\\Presentation\\MainMenu.cs",
               "RelativeToolTip": "Presentation\\MainMenu.cs",
               "ViewState": "AgIAAIEAAAAAAAAAAAAQwJUAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

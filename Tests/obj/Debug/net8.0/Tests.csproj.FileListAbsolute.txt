@@ -1,0 +1,219 @@
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\CoverletSourceRootsMapping_Tests
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\testhost.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\testhost.exe
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\NUnit3.TestAdapter.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\NUnit3.TestAdapter.pdb
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\nunit.engine.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\nunit.engine.api.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\nunit.engine.core.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\testcentric.engine.metadata.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\Tests.deps.json
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\Tests.runtimeconfig.json
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\Tests.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\Tests.pdb
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\Castle.Core.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\Microsoft.TestPlatform.CoreUtilities.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\Microsoft.TestPlatform.CommunicationUtilities.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\Microsoft.TestPlatform.CrossPlatEngine.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\Microsoft.TestPlatform.Utilities.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.Common.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\Moq.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\Newtonsoft.Json.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\NuGet.Frameworks.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\nunit.framework.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.Messages.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\Application.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\Domain.dll
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\Application.pdb
+E:\Kris Faks\PetStore\Tests\bin\Debug\net8.0\Domain.pdb
+E:\Kris Faks\PetStore\Tests\obj\Debug\net8.0\Tests.csproj.AssemblyReference.cache
+E:\Kris Faks\PetStore\Tests\obj\Debug\net8.0\Tests.GeneratedMSBuildEditorConfig.editorconfig
+E:\Kris Faks\PetStore\Tests\obj\Debug\net8.0\Tests.AssemblyInfoInputs.cache
+E:\Kris Faks\PetStore\Tests\obj\Debug\net8.0\Tests.AssemblyInfo.cs
+E:\Kris Faks\PetStore\Tests\obj\Debug\net8.0\Tests.csproj.CoreCompileInputs.cache
+E:\Kris Faks\PetStore\Tests\obj\Debug\net8.0\Tests.csproj.Up2Date
+E:\Kris Faks\PetStore\Tests\obj\Debug\net8.0\Tests.dll
+E:\Kris Faks\PetStore\Tests\obj\Debug\net8.0\refint\Tests.dll
+E:\Kris Faks\PetStore\Tests\obj\Debug\net8.0\Tests.pdb
+E:\Kris Faks\PetStore\Tests\obj\Debug\net8.0\Tests.genruntimeconfig.cache
+E:\Kris Faks\PetStore\Tests\obj\Debug\net8.0\ref\Tests.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\CoverletSourceRootsMapping_Tests
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\testhost.exe
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\testhost.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\NUnit3.TestAdapter.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\NUnit3.TestAdapter.pdb
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\nunit.engine.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\nunit.engine.api.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\nunit.engine.core.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\testcentric.engine.metadata.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\Tests.deps.json
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\Tests.runtimeconfig.json
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\Tests.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\Tests.pdb
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\Castle.Core.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\Microsoft.TestPlatform.CoreUtilities.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\Microsoft.TestPlatform.PlatformAbstractions.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.ObjectModel.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\Microsoft.TestPlatform.CommunicationUtilities.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\Microsoft.TestPlatform.CrossPlatEngine.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\Microsoft.TestPlatform.Utilities.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\Microsoft.VisualStudio.TestPlatform.Common.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\Moq.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\NuGet.Frameworks.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\nunit.framework.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\System.Diagnostics.EventLog.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\cs\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\cs\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\de\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\de\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\es\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\es\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\fr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\fr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\it\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\it\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\ja\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\ja\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\ko\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\ko\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\pl\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\pl\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\pt-BR\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\pt-BR\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\ru\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\ru\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\tr\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\tr\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\zh-Hans\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\zh-Hans\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CommunicationUtilities.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\zh-Hant\Microsoft.TestPlatform.CrossPlatEngine.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\zh-Hant\Microsoft.VisualStudio.TestPlatform.Common.resources.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.Messages.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\Application.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\Domain.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\Application.pdb
+C:\Fakultet-projekti\PetStore\PetStore\Tests\bin\Debug\net8.0\Domain.pdb
+C:\Fakultet-projekti\PetStore\PetStore\Tests\obj\Debug\net8.0\Tests.csproj.AssemblyReference.cache
+C:\Fakultet-projekti\PetStore\PetStore\Tests\obj\Debug\net8.0\Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Fakultet-projekti\PetStore\PetStore\Tests\obj\Debug\net8.0\Tests.AssemblyInfoInputs.cache
+C:\Fakultet-projekti\PetStore\PetStore\Tests\obj\Debug\net8.0\Tests.AssemblyInfo.cs
+C:\Fakultet-projekti\PetStore\PetStore\Tests\obj\Debug\net8.0\Tests.csproj.CoreCompileInputs.cache
+C:\Fakultet-projekti\PetStore\PetStore\Tests\obj\Debug\net8.0\Tests.sourcelink.json
+C:\Fakultet-projekti\PetStore\PetStore\Tests\obj\Debug\net8.0\Tests.csproj.Up2Date
+C:\Fakultet-projekti\PetStore\PetStore\Tests\obj\Debug\net8.0\Tests.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\obj\Debug\net8.0\refint\Tests.dll
+C:\Fakultet-projekti\PetStore\PetStore\Tests\obj\Debug\net8.0\Tests.pdb
+C:\Fakultet-projekti\PetStore\PetStore\Tests\obj\Debug\net8.0\Tests.genruntimeconfig.cache
+C:\Fakultet-projekti\PetStore\PetStore\Tests\obj\Debug\net8.0\ref\Tests.dll

@@ -9,3 +9,15 @@ E:\Kris Faks\PetStore\Domain\obj\Debug\net8.0\Domain.dll
 E:\Kris Faks\PetStore\Domain\obj\Debug\net8.0\refint\Domain.dll
 E:\Kris Faks\PetStore\Domain\obj\Debug\net8.0\Domain.pdb
 E:\Kris Faks\PetStore\Domain\obj\Debug\net8.0\ref\Domain.dll
+C:\Fakultet-projekti\PetStore\PetStore\Domain\bin\Debug\net8.0\Domain.deps.json
+C:\Fakultet-projekti\PetStore\PetStore\Domain\bin\Debug\net8.0\Domain.dll
+C:\Fakultet-projekti\PetStore\PetStore\Domain\bin\Debug\net8.0\Domain.pdb
+C:\Fakultet-projekti\PetStore\PetStore\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Fakultet-projekti\PetStore\PetStore\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+C:\Fakultet-projekti\PetStore\PetStore\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+C:\Fakultet-projekti\PetStore\PetStore\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+C:\Fakultet-projekti\PetStore\PetStore\Domain\obj\Debug\net8.0\Domain.sourcelink.json
+C:\Fakultet-projekti\PetStore\PetStore\Domain\obj\Debug\net8.0\Domain.dll
+C:\Fakultet-projekti\PetStore\PetStore\Domain\obj\Debug\net8.0\refint\Domain.dll
+C:\Fakultet-projekti\PetStore\PetStore\Domain\obj\Debug\net8.0\Domain.pdb
+C:\Fakultet-projekti\PetStore\PetStore\Domain\obj\Debug\net8.0\ref\Domain.dll
