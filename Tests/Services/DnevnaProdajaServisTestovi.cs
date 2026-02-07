@@ -18,9 +18,9 @@ namespace Tests.Services
         {
             Ljubimac ljubimac = new Ljubimac { Ime = "Tedi", LatinskiNaziv = "Latinski", ProdajnaCena = 100m };
 
-            var ljubimacRepozitorijum = new Mock<ILjubimacRepozitorijum>();
-            var racunRepozitorijum = new Mock<IRacunRepozitorijum>();
-            var logovanje = new Mock<ILogovanjeDogadjaja>();
+            Mock<ILjubimacRepozitorijum> ljubimacRepozitorijum = new Mock<ILjubimacRepozitorijum>();
+            Mock<IRacunRepozitorijum> racunRepozitorijum = new Mock<IRacunRepozitorijum>();
+            Mock<ILogovanjeDogadjaja> logovanje = new Mock<ILogovanjeDogadjaja>();
 
             ljubimacRepozitorijum.Setup(x => x.VratiPoId(ljubimac.Id)).Returns(ljubimac);
 

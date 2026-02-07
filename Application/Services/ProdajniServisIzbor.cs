@@ -20,7 +20,7 @@ namespace Application.Services
 
         public IProdajaServis Izaberi()
         {
-            var now = DateTime.Now.TimeOfDay;
+            TimeSpan now = DateTime.Now.TimeOfDay;
 
             TimeSpan pocetakPrveSmene = new TimeSpan(8, 0, 0);
             TimeSpan medjusmena = new TimeSpan(16, 0, 0);

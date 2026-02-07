@@ -28,7 +28,7 @@ namespace Application.Services
                 return null;
             }
 
-            var korisnik = _korisnikRepozitorijum.NadjiPoKorisnickomImenu(username);
+            Korisnik? korisnik = _korisnikRepozitorijum.NadjiPoKorisnickomImenu(username);
             if (korisnik is null || korisnik.Lozinka != password)
             {
                 _logovanjeDogadjaja.Loguj(TipEvidencije.WARNING, $"Neuspesno logovanje za korisnika {username}.");

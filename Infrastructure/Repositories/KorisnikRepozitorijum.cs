@@ -6,6 +6,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Reflection.Metadata;
+using System.Reflection.Metadata.Ecma335;
 using System.Text;
 using System.Threading.Tasks;
 
@@ -40,20 +41,45 @@ namespace Infrastructure.Repositories
             return ProcitajKorisnike().FirstOrDefault(x => x.KorisnickoIme.ToUpper().Equals(username.ToUpper()));
         }
 
-        public void Dodaj(Korisnik korisnik) => ProcitajKorisnike().Add(korisnik);
-
-        public void Azuriraj(Korisnik korisnik)
-        {
-            List<Korisnik> svi = ProcitajKorisnike();
-
-            var index = svi.FindIndex(x => x.Id == korisnik.Id);
-            if (index >= 0) svi[index] = korisnik;
+        public bool Dodaj(Korisnik korisnik) {
+            try{
+                ProcitajKorisnike().Add(korisnik);
+                return true;
+            }catch{
+                return false;
+            }
         }
 
-        public void Sacuvaj()
+        public bool Azuriraj(Korisnik korisnik)
         {
-            List<Korisnik> svi = ProcitajKorisnike();
-            _jsonFile.WriteList(_path, svi);
+            try
+            {
+                List<Korisnik> svi = ProcitajKorisnike();
+
+                int index = svi.FindIndex(x => x.Id == korisnik.Id);
+                if (index >= 0) svi[index] = korisnik;
+                return true;
+            }
+            catch
+            {
+                return false;
+            }
+            
+        }
+
+        public bool Sacuvaj()
+        {
+            try
+            {
+                List<Korisnik> svi = ProcitajKorisnike();
+                _jsonFile.WriteList(_path, svi);
+                return true;
+            }
+            catch
+            {
+                return false;
+            }
+            
         }
     }
 }

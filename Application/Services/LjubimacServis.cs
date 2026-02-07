@@ -27,7 +27,7 @@ namespace Application.Services
 
         public Ljubimac DodajLjubimca(Ljubimac ljubimac)
         {
-            var brojLjubimaca = _ljubimacRepozitorijum.IzbrojSve();
+            int brojLjubimaca = _ljubimacRepozitorijum.IzbrojSve();
             if(brojLjubimaca >= MaksimalnoLjubimaca)
             {
                 _logovanjeDogadjaja.Loguj(TipEvidencije.ERROR, "Pokusano dodavanje vise ljubimaca od maksimalnog dozvoljenog broja (10).");

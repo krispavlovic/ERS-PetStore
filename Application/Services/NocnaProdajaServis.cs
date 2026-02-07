@@ -24,16 +24,16 @@ namespace Application.Services
 
         public FiskalniRacun ProdajLjubimca(Guid ljubimacId, string imeProdavca)
         {
-            var ljubimac = _ljubimacRepozitorijum.VratiPoId(ljubimacId);
+            Ljubimac? ljubimac = _ljubimacRepozitorijum.VratiPoId(ljubimacId);
             if (ljubimac is null) throw new InvalidOperationException("Ljubimac nije pronadjen.");
             if (ljubimac.Prodat) throw new InvalidOperationException("Ljubimac je vec prodat.");
 
             ljubimac.MarkirajProdato();
 
             // +10% poreza
-            var total = ljubimac.ProdajnaCena * 1.10m;
+            decimal total = ljubimac.ProdajnaCena * 1.10m;
 
-            var fiskalniRacun = new FiskalniRacun
+            FiskalniRacun fiskalniRacun = new FiskalniRacun
             {
                 ImeProdavca = imeProdavca,
                 VremeProdaje = DateTime.Now,

@@ -18,19 +18,19 @@ namespace Infrastructure.Json
         {
             if (!File.Exists(path)) return new List<T>();
 
-            var json = File.ReadAllText(path);
+            string json = File.ReadAllText(path);
             if (string.IsNullOrWhiteSpace(json)) return new List<T>();
 
-            var data = JsonSerializer.Deserialize<List<T>>(json, Options);
+            List<T>? data = JsonSerializer.Deserialize<List<T>>(json, Options);
             return data ?? new List<T>();
         }
 
         public void WriteList<T>(string path, List<T> data)
         {
-            var dir = Path.GetDirectoryName(path);
+            string? dir = Path.GetDirectoryName(path);
             if (!string.IsNullOrWhiteSpace(dir)) Directory.CreateDirectory(dir);
 
-            var json = JsonSerializer.Serialize(data, Options);
+            string json = JsonSerializer.Serialize(data, Options);
             File.WriteAllText(path, json);
         }
     }

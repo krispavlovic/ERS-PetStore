@@ -10,8 +10,8 @@ namespace Application.Interfaces
     {
         List<T> VratiSve();
         T? VratiPoId(Guid id);
-        void Dodaj(T entity);
-        void Azuriraj(T entity);
-        void Sacuvaj();
+        bool Dodaj(T entity);
+        bool Azuriraj(T entity);
+        bool Sacuvaj();
     }
 }

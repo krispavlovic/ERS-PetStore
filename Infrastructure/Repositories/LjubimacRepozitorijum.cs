@@ -37,19 +37,49 @@ namespace Infrastructure.Repositories
 
         public Ljubimac? VratiPoId(Guid id) => ProcitajLjubimce().FirstOrDefault(ljubimac => ljubimac.Id == id);
 
-        public void Dodaj(Ljubimac ljubimac) => ProcitajLjubimce().Add(ljubimac);
-
-        public void Azuriraj(Ljubimac ljubimac)
+        public bool Dodaj(Ljubimac ljubimac)
         {
-            List<Ljubimac> svi = ProcitajLjubimce();
-            var index = svi.FindIndex(x => x.Id == ljubimac.Id);
-            if (index >= 0) svi[index] = ljubimac;
+            try
+            {
+                ProcitajLjubimce().Add(ljubimac);
+                return true;
+            }
+            catch
+            {
+                return false;
+            }
+            
         }
 
-        public void Sacuvaj()
+        public bool Azuriraj(Ljubimac ljubimac)
         {
-            List<Ljubimac> svi = ProcitajLjubimce();
-            _jsonFile.WriteList(_path, svi);
+            try
+            {
+                List<Ljubimac> svi = ProcitajLjubimce();
+                int index = svi.FindIndex(x => x.Id == ljubimac.Id);
+                if (index >= 0) svi[index] = ljubimac;
+                return true;
+            }
+            catch
+            {
+                return false;
+            }
+            
+        }
+
+        public bool Sacuvaj()
+        {
+            try
+            {
+                List<Ljubimac> svi = ProcitajLjubimce();
+                _jsonFile.WriteList(_path, svi);
+                return true;
+            }
+            catch
+            {
+                return false;
+            }
+            
         }
     }
 }

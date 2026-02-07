@@ -1,0 +1,16 @@
+INFO | 2026-02-07 23:14:59 | Korisnik 'menadzer' se uspesno ulogovao kao Menadzer.
+INFO | 2026-02-07 23:15:23 | Dodat ljubimac 'Emi' (Catolin).
+INFO | 2026-02-07 23:15:34 | Korisnik 'prodavac' se uspesno ulogovao kao Prodavac.
+INFO | 2026-02-07 23:16:43 | NOCNA PRODAJA: Prodat ljubimac 'Fifi' za 132.00, prodavac: Marko Prodavko
+INFO | 2026-02-07 23:16:52 | Korisnik 'menadzer' se uspesno ulogovao kao Menadzer.
+INFO | 2026-02-07 23:21:29 | Korisnik 'menadzer' se uspesno ulogovao kao Menadzer.
+INFO | 2026-02-07 23:23:52 | Korisnik 'menadzer' se uspesno ulogovao kao Menadzer.
+INFO | 2026-02-07 23:25:37 | Korisnik 'menadzer' se uspesno ulogovao kao Menadzer.
+INFO | 2026-02-07 23:26:09 | Korisnik 'menadzer' se uspesno ulogovao kao Menadzer.
+INFO | 2026-02-07 23:27:26 | Korisnik 'menadzer' se uspesno ulogovao kao Menadzer.
+ERROR | 2026-02-07 23:27:35 | Pokusano dodavanje ljubimca sa nemogucom cenom.
+INFO | 2026-02-07 23:27:51 | Dodat ljubimac 'Roro' (Fifi).
+INFO | 2026-02-07 23:27:58 | Korisnik 'prodavac' se uspesno ulogovao kao Prodavac.
+WARNING | 2026-02-07 23:28:15 | Neuspesno logovanje za korisnika menadzer.
+INFO | 2026-02-07 23:28:19 | Korisnik 'menadzer' se uspesno ulogovao kao Menadzer.
+ERROR | 2026-02-07 23:28:36 | Pokusano dodavanje ljubimca sa nemogucom cenom.

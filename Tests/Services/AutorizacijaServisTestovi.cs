@@ -17,15 +17,15 @@ namespace Tests.Services
         [Test]
         public void Login_DobriKredencijali_VratiKorisnika()
         {
-            var korisnici = new Mock<IKorisnikRepozitorijum>();
-            var logovanje = new Mock<ILogovanjeDogadjaja>();
+            Mock<IKorisnikRepozitorijum> korisnici = new Mock<IKorisnikRepozitorijum>();
+            Mock<ILogovanjeDogadjaja> logovanje = new Mock<ILogovanjeDogadjaja>();
 
             korisnici.Setup(x => x.NadjiPoKorisnickomImenu("prodavac"))
                 .Returns(new Korisnik { KorisnickoIme = "prodavac", Lozinka = "prodavac123", Uloga = KorisnickaUloga.Prodavac });
 
-            var autorizacija = new AutorizacijaServis(korisnici.Object, logovanje.Object);
+            AutorizacijaServis autorizacija = new AutorizacijaServis(korisnici.Object, logovanje.Object);
 
-            var rezultat = autorizacija.Login("prodavac", "prodavac123");
+            Korisnik? rezultat = autorizacija.Login("prodavac", "prodavac123");
 
             Assert.That(rezultat, Is.Not.Null);
             Assert.That(rezultat!.Uloga, Is.EqualTo(KorisnickaUloga.Prodavac));
@@ -34,15 +34,15 @@ namespace Tests.Services
         [Test]
         public void Login_LosiKredencijali_VratiNull()
         {
-            var korisnici = new Mock<IKorisnikRepozitorijum>();
-            var logovanje = new Mock<ILogovanjeDogadjaja>();
+            Mock<IKorisnikRepozitorijum> korisnici = new Mock<IKorisnikRepozitorijum>();
+            Mock<ILogovanjeDogadjaja> logovanje = new Mock<ILogovanjeDogadjaja>();
 
             korisnici.Setup(x => x.NadjiPoKorisnickomImenu("prodavac"))
                 .Returns(new Korisnik { KorisnickoIme = "prodavac", Lozinka = "prodavac123", Uloga = KorisnickaUloga.Prodavac });
 
-            var autorizacija = new AutorizacijaServis(korisnici.Object, logovanje.Object);
+            AutorizacijaServis autorizacija = new AutorizacijaServis(korisnici.Object, logovanje.Object);
 
-            var rezultat = autorizacija.Login("prodavac", "pogresni_password");
+            Korisnik? rezultat = autorizacija.Login("prodavac", "pogresni_password");
 
             Assert.That(rezultat, Is.Null);
             logovanje.Verify(x => x.Loguj(TipEvidencije.WARNING, It.IsAny<string>()), Times.AtLeastOnce);

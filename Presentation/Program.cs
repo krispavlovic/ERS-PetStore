@@ -7,7 +7,7 @@ using Infrastructure.Repositories;
 using Infrastructure.TestPodaci;
 using Presentation;
 
-CuvanjePodataka opcije = new CuvanjePodataka { FolderSaPodacima = "Data" };
+CuvanjePodataka opcije = new CuvanjePodataka { FolderSaPodacima = "Podaci" };
 
 // Infrastruktura
 
